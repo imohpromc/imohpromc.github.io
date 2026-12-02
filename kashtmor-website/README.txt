@@ -1,4 +1,4 @@
-KASHTMOR WEBSITE — QUICK START
+imohpromc WEBSITE — QUICK START
 
 Files:
 - index.html: page content
@@ -8,16 +8,16 @@ Files:
 
 PUBLISH FREE WITH GITHUB PAGES:
 1. Create or sign in to a GitHub account at https://github.com
-2. Create a NEW PUBLIC repository named: kashtmor
+2. Create a NEW PUBLIC repository named: imohpromc
 3. Upload the contents of this folder (index.html, style.css, script.js, and assets folder) to the repository root.
 4. Open repository Settings > Pages.
 5. Under Build and deployment, choose "Deploy from a branch".
 6. Choose branch "main" and folder "/ (root)", then Save.
 7. Wait for GitHub Pages to publish. Your site should be at:
-   https://YOUR-GITHUB-USERNAME.github.io/kashtmor/
+   https://YOUR-GITHUB-USERNAME.github.io/imohpromc/
 
 BEFORE PUBLISHING:
-- Replace hello@kashtmor.example in index.html with a public email you want visitors to use.
+- Replace hello@imohpromc.example in index.html with a public email you want visitors to use.
 - Review the About text and project descriptions. Edit them to match what you want public.
 - You can replace the project cards or add links when you have demos.
 
